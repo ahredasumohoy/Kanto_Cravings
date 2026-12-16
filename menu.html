@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore the delicious and affordable Filipino street food menu at Kanto Cravings.">
+
+    <title>Our Menu | Kanto Cravings</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                KANTO <span>CRAVINGS</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation menu" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html" class="active">Menu</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- MENU INTRODUCTION -->
+        <section class="menu-intro">
+            <p class="tagline">DELICIOUSLY FILIPINO!</p>
+            <h1>Our Street Food Menu</h1>
+            <p>
+                Satisfy your cravings with our affordable
+                and delicious Filipino street food favorites!
+            </p>
+        </section>
+
+        <!-- MENU FILTER -->
+        <section class="menu-section">
+
+            <div class="menu-filters">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="egg">Egg Favorites</button>
+                <button class="filter-btn" data-category="fried">Fried Snacks</button>
+                <button class="filter-btn" data-category="other">Others</button>
+            </div>
+
+            <!-- FOOD PRODUCTS -->
+            <div class="menu-container">
+
+                <article class="menu-card" data-category="egg">
+                    <img src="https://placehold.co/400x300?text=Kwek-Kwek"
+                        alt="Kwek-kwek made with battered quail eggs">
+                    <div class="menu-info">
+                        <h2>Kwek-Kwek</h2>
+                        <p>Crispy orange-battered quail eggs served with dipping sauce.</p>
+                        <span class="price">₱15.00 / stick</span>
+                    </div>
+                </article>
+
+                <article class="menu-card" data-category="fried">
+                    <img src="https://placehold.co/400x300?text=Fish+Balls"
+                        alt="Golden fried fish balls">
+                    <div class="menu-info">
+                        <h2>Fish Balls</h2>
+                        <p>A classic Filipino snack served with sweet and spicy sauce.</p>
+                        <span class="price">₱10.00 / serving</span>
+                    </div>
+                </article>
+
+                <article class="menu-card" data-category="fried">
+                    <img src="https://placehold.co/400x300?text=Squid+Balls"
+                        alt="Fried squid balls on skewers">
+                    <div class="menu-info">
+                        <h2>Squid Balls</h2>
+                        <p>Delicious fried seafood balls perfect for snack time.</p>
+                        <span class="price">₱15.00 / serving</span>
+                    </div>
+                </article>
+
+                <article class="menu-card" data-category="fried">
+                    <img src="https://placehold.co/400x300?text=Tempura"
+                        alt="Filipino tempura street food">
+                    <div class="menu-info">
+                        <h2>Tempura</h2>
+                        <p>Crispy and tasty battered snacks served with sauce.</p>
+                        <span class="price">₱10.00 / stick</span>
+                    </div>
+                </article>
+
+                <article class="menu-card" data-category="fried">
+                    <img src="https://placehold.co/400x300?text=Kikiam"
+                        alt="Fried Filipino kikiam">
+                    <div class="menu-info">
+                        <h2>Kikiam</h2>
+                        <p>Savory Filipino street food served freshly fried.</p>
+                        <span class="price">₱10.00 / serving</span>
+                    </div>
+                </article>
+
+                <article class="menu-card" data-category="other">
+                    <img src="https://placehold.co/400x300?text=Cheese+Sticks"
+                        alt="Crispy cheese sticks">
+                    <div class="menu-info">
+                        <h2>Cheese Sticks</h2>
+                        <p>Crunchy wrappers filled with melted cheese.</p>
+                        <span class="price">₱15.00 / serving</span>
+                    </div>
+                </article>
+
+            </div>
+
+            <p class="menu-note">
+                Note: Prices shown are sample prices and may vary.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Kanto Cravings. All Rights Reserved.</p>
+        <p>Your Everyday Street Food Cravings!</p>
+    </footer>
+
+</body>
+</html>

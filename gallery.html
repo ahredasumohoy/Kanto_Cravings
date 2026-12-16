@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore Filipino street food favorites at Kanto Cravings.">
+
+    <title>Gallery | Kanto Cravings</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                KANTO <span>CRAVINGS</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation menu" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- GALLERY INTRODUCTION -->
+        <section class="gallery-intro">
+            <p class="tagline">A TASTE OF THE STREETS</p>
+            <h1>Our Food Gallery</h1>
+            <p>
+                Take a look at our delicious Filipino street food favorites!
+            </p>
+        </section>
+
+        <!-- FOOD GALLERY -->
+        <section class="gallery-section">
+
+            <div class="gallery-container">
+
+                <figure class="gallery-card">
+                    <button class="gallery-image"
+                        data-image="https://placehold.co/800x600?text=Kwek-Kwek"
+                        data-caption="Kwek-Kwek - Crispy battered quail eggs">
+                        <img src="https://placehold.co/400x300?text=Kwek-Kwek"
+                            alt="Kwek-kwek Filipino street food">
+                    </button>
+                    <figcaption>
+                        <h2>Kwek-Kwek</h2>
+                        <p>Crispy, tasty, and satisfying!</p>
+                    </figcaption>
+                </figure>
+
+                <figure class="gallery-card">
+                    <button class="gallery-image"
+                        data-image="https://placehold.co/800x600?text=Fish+Balls"
+                        data-caption="Fish Balls - A Filipino street food classic">
+                        <img src="https://placehold.co/400x300?text=Fish+Balls"
+                            alt="Filipino fish balls">
+                    </button>
+                    <figcaption>
+                        <h2>Fish Balls</h2>
+                        <p>A classic favorite with dipping sauce.</p>
+                    </figcaption>
+                </figure>
+
+                <figure class="gallery-card">
+                    <button class="gallery-image"
+                        data-image="https://placehold.co/800x600?text=Tempura"
+                        data-caption="Tempura - Crunchy Filipino street food">
+                        <img src="https://placehold.co/400x300?text=Tempura"
+                            alt="Filipino tempura street food">
+                    </button>
+                    <figcaption>
+                        <h2>Tempura</h2>
+                        <p>Crunchy bites full of flavor.</p>
+                    </figcaption>
+                </figure>
+
+                <figure class="gallery-card">
+                    <button class="gallery-image"
+                        data-image="https://placehold.co/800x600?text=Squid+Balls"
+                        data-caption="Squid Balls - Delicious fried snacks">
+                        <img src="https://placehold.co/400x300?text=Squid+Balls"
+                            alt="Fried squid balls">
+                    </button>
+                    <figcaption>
+                        <h2>Squid Balls</h2>
+                        <p>Perfect for your afternoon cravings.</p>
+                    </figcaption>
+                </figure>
+
+                <figure class="gallery-card">
+                    <button class="gallery-image"
+                        data-image="https://placehold.co/800x600?text=Kikiam"
+                        data-caption="Kikiam - A savory Filipino street food">
+                        <img src="https://placehold.co/400x300?text=Kikiam"
+                            alt="Fried Filipino kikiam">
+                    </button>
+                    <figcaption>
+                        <h2>Kikiam</h2>
+                        <p>A delicious street food classic.</p>
+                    </figcaption>
+                </figure>
+
+                <figure class="gallery-card">
+                    <button class="gallery-image"
+                        data-image="https://placehold.co/800x600?text=Cheese+Sticks"
+                        data-caption="Cheese Sticks - Crispy and cheesy snacks">
+                        <img src="https://placehold.co/400x300?text=Cheese+Sticks"
+                            alt="Crispy cheese sticks">
+                    </button>
+                    <figcaption>
+                        <h2>Cheese Sticks</h2>
+                        <p>Crunchy outside, cheesy inside.</p>
+                    </figcaption>
+                </figure>
+
+            </div>
+
+        </section>
+
+        <!-- IMAGE LIGHTBOX -->
+        <dialog id="imageModal" class="image-modal">
+            <button id="closeModal" class="close-modal"
+                aria-label="Close image preview">&times;</button>
+
+            <img id="modalImage" src="" alt="">
+
+            <p id="modalCaption"></p>
+        </dialog>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Kanto Cravings. All Rights Reserved.</p>
+        <p>Your Everyday Street Food Cravings!</p>
+    </footer>
+
+</body>
+</html>
