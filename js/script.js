@@ -4,23 +4,24 @@
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
 
-// Open and close the navigation menu
-menuToggle.addEventListener("click", function () {
+if (menuToggle && navLinks) {
 
-    navLinks.classList.toggle("show");
+    menuToggle.addEventListener("click", function () {
 
-    // Update accessibility state
-    const isOpen = navLinks.classList.contains("show");
+        navLinks.classList.toggle("show");
 
-    menuToggle.setAttribute("aria-expanded", isOpen);
+        const isOpen = navLinks.classList.contains("show");
 
-    menuToggle.setAttribute(
-        "aria-label",
-        isOpen ? "Close navigation menu" : "Open navigation menu"
-    );
+        menuToggle.setAttribute("aria-expanded", isOpen);
 
-});
+        menuToggle.setAttribute(
+            "aria-label",
+            isOpen ? "Close navigation menu" : "Open navigation menu"
+        );
 
+    });
+
+}
 // MENU CATEGORY FILTER
 
 const filterButtons = document.querySelectorAll(".filter-btn");
@@ -59,45 +60,46 @@ filterButtons.forEach(function(button) {
 
 });
 
-// IMAGE GALLERY LIGHTBOX
 
-const galleryImages = document.querySelectorAll(".gallery-image");
-const imageModal = document.getElementById("imageModal");
-const modalImage = document.getElementById("modalImage");
-const modalCaption = document.getElementById("modalCaption");
-const closeModal = document.getElementById("closeModal");
+  // IMAGE GALLERY LIGHTBOX
 
-// Open image preview
-galleryImages.forEach(function(button) {
+  const galleryImages = document.querySelectorAll(".gallery-image");
+  const imageModal = document.getElementById("imageModal");
 
-    button.addEventListener("click", function() {
+  if (imageModal) {
 
-        const image = button.dataset.image;
-        const caption = button.dataset.caption;
+      const modalImage = document.getElementById("modalImage");
+      const modalCaption = document.getElementById("modalCaption");
+      const closeModal = document.getElementById("closeModal");
 
-        modalImage.src = image;
-        modalImage.alt = caption;
-        modalCaption.textContent = caption;
+      galleryImages.forEach(function(button) {
 
-        imageModal.showModal();
+          button.addEventListener("click", function() {
 
-    });
+              modalImage.src = button.dataset.image;
+              modalImage.alt = button.dataset.caption;
+              modalCaption.textContent = button.dataset.caption;
 
-});
+              imageModal.showModal();
 
-// Close image preview
-closeModal.addEventListener("click", function() {
-    imageModal.close();
-});
+          });
 
-// Close when clicking outside the image dialog
-imageModal.addEventListener("click", function(event) {
+      });
 
-    if (event.target === imageModal) {
-        imageModal.close();
-    }
+      closeModal.addEventListener("click", function() {
+          imageModal.close();
+      });
 
-});
+      imageModal.addEventListener("click", function(event) {
+
+          if (event.target === imageModal) {
+              imageModal.close();
+          }
+
+      });
+
+  }
+  
 
 // CONTACT FORM VALIDATION
 
