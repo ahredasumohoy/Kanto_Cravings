@@ -30,8 +30,21 @@ The purpose of this website is to introduce the business, display its food menu 
 - Responsive design
 
 ## Screenshots
-Add screenshots of all five website pages here.
 
+### Home Page
+![Home Page](screenshots/home.png)
+
+### About Page
+![About Page](screenshots/about.png)
+
+### Menu Page
+![Menu Page](screenshots/menu.png)
+
+### Gallery Page
+![Gallery Page](screenshots/gallery.png)
+
+### Contact Page
+![Contact Page](screenshots/contact.png)
 ## How to Run
 1. Clone or download this repository.
 2. Open the folder in Visual Studio Code.
