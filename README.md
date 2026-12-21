@@ -51,4 +51,6 @@ The purpose of this website is to introduce the business, display its food menu 
 3. Open index.html using Live Server.
 
 ## Credits
-Add the sources of images and other resources used in this project.
+- Street food images: Personal image and Microsoft image search.
+- Development tools: Visual Studio Code.
+- Technologies: HTML5, CSS3, and JavaScript.
